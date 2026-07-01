@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Single Pomodoro Tab",
+  "version": "1.0.0",
+  "description": "Keeps exactly one tab open for the Pomodoro app and focuses it on browser startup.",
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mbogdan0.github.io/simple-pomodoro/*"
+  ]
+}
